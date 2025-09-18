@@ -1,0 +1,112 @@
+:root {
+    --dark-color: #19283f;
+    --green-color: #33d1cc;
+    --action-color: #DC143C;
+    --action-hover: #F75270;
+    --accordion-collapse: #ADEED9;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+/* styling the navbar */
+.navbar {
+    background-color: var(--dark-color);
+}
+
+.navbar .navbar-nav .nav-link {
+    color: #fff;
+}
+
+.navbar .navbar-nav .nav-link.active,
+.navbar .navbar-nav .nav-link:focus,
+.navbar .navbar-nav .nav-link:hover {
+    color: var(--green-color);
+}
+
+.navbar .search {
+    border-left: 2px solid var(--green-color);
+}
+
+.navbar .search svg {
+    color: var(--green-color);
+}
+
+/* .fa-magnifying-glass
+{
+        color: var(--green-color);
+} */
+
+.navbar .navbar-toggler {
+    color: var(--green-color);
+    border-color: var(--green-color);
+}
+
+.navbar .navbar-toggler {
+    box-shadow: none;
+}
+
+
+.btn {
+    background-color: var(--action-color);
+}
+
+.btn:hover, .btn:focus .btn:visited {
+    background-color: var(--action-hover);
+}
+
+/* end the navbar */
+/* hero section */
+.hero-section {
+    height: calc(100vh);
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(../assests/images/banner1.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    margin-top: 0px;
+}
+
+/* end hero section */
+/* destinations section */
+
+
+/* end destinations section */
+
+.accordion-button {
+    background-color: var(--green-color);
+
+
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: var(--green-color);
+    color: #FFD93D;
+}
+
+.accordion-button:focus {
+    box-shadow: none;
+}
+
+.accordion-collapse {
+    background-color: var(--accordion-collapse);
+
+}
+
+.acc-btn {
+    background-color: #03A6A1;
+    color: #fff;
+}
+
+.contact-section {
+    /* height: calc(100vh); */
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(../assests/images/banner2.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    opacity: 0.9;
+}
+
+.form-control {
+    box-shadow: none;
+}
